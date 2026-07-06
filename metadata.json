@@ -1,0 +1,6 @@
+{
+  "name": "SMKS Muhammadiyah 1 Genteng",
+  "description": "Landing page modern dan profesional untuk SMKS Muhammadiyah 1 Genteng, menampilkan fasilitas, konsentrasi keahlian, berita terbaru, dan informasi PPDB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

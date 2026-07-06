@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: var(--font-heading), sans-serif;
+  --font-sans: var(--font-sans), sans-serif;
+
+  --color-blue-50: #f0f6fc;
+  --color-blue-100: #dceaf7;
+  --color-blue-800: #002c59;
+  --color-blue-900: #003366;
+  --color-blue-950: #001f3f;
+
+  --color-amber-400: #FFC107;
+  --color-amber-500: #e0a800;
+  --color-amber-600: #c69400;
+}
